@@ -1,0 +1,127 @@
+{
+  "azienda": "DEMO",
+  "paese": "IT",
+  "fe": "si",
+  "preventivo": {
+    "azienda": "DEMO",
+    "id": "P1",
+    "stato": "accettato",
+    "righe": [
+      {
+        "id": "P1a",
+        "sku": "A",
+        "unita": "pz",
+        "q": 10
+      },
+      {
+        "id": "P1b",
+        "sku": "B",
+        "unita": "pz",
+        "q": 2
+      }
+    ]
+  },
+  "ordine": {
+    "azienda": "DEMO",
+    "id": "O1",
+    "stato": "confermato",
+    "preventivo": "P1",
+    "righe": [
+      {
+        "id": "O1a",
+        "sku": "A",
+        "unita": "pz",
+        "tipo": "bene",
+        "origine": "P1a",
+        "q": 8
+      },
+      {
+        "id": "O1c",
+        "sku": "C",
+        "unita": "pz",
+        "tipo": "bene",
+        "origine": null,
+        "q": 3
+      }
+    ]
+  },
+  "ddt": [
+    {
+      "azienda": "DEMO",
+      "id": "D1",
+      "stato": "emesso",
+      "trasporto": true,
+      "ordine": "O1",
+      "righe": [
+        {
+          "id": "D1a",
+          "ordineRiga": "O1a",
+          "sku": "A",
+          "unita": "pz",
+          "q": 5
+        },
+        {
+          "id": "D1c",
+          "ordineRiga": "O1c",
+          "sku": "C",
+          "unita": "pz",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "azienda": "DEMO",
+      "id": "D2",
+      "stato": "emesso",
+      "trasporto": true,
+      "ordine": "O1",
+      "righe": [
+        {
+          "id": "D2a",
+          "ordineRiga": "O1a",
+          "sku": "A",
+          "unita": "pz",
+          "q": 2
+        }
+      ]
+    }
+  ],
+  "fatture": [
+    {
+      "azienda": "DEMO",
+      "id": "F1",
+      "stato": "emessa",
+      "ordine": "O1",
+      "accompagnatoria": true,
+      "righe": [
+        {
+          "id": "F1a",
+          "ordineRiga": "O1a",
+          "ddt": "D1",
+          "ddtRiga": "D1a",
+          "sku": "A",
+          "unita": "pz",
+          "q": 5
+        },
+        {
+          "id": "F1c",
+          "ordineRiga": "O1c",
+          "ddt": "D1",
+          "ddtRiga": "D1c",
+          "sku": "C",
+          "unita": "pz",
+          "q": 3
+        }
+      ]
+    }
+  ],
+  "esiti": [
+    {
+      "azienda": "DEMO",
+      "id": "R1",
+      "fattura": "F1",
+      "canale": "SdI",
+      "stato": "consegnata"
+    }
+  ]
+}

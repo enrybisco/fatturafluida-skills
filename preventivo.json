@@ -1,0 +1,23 @@
+{
+  "tipo": "preventivo",
+  "emittente": "Studio Esempio",
+  "destinatario": "Impresa Demo",
+  "riferimento": "P1",
+  "data": "18/12/2026",
+  "valuta": "EUR",
+  "righe": [
+    {
+      "voce": "Kit dimostrativo · pz",
+      "q": 10,
+      "prezzo": 12.5,
+      "iva": 22
+    },
+    {
+      "voce": "Accessori · pz",
+      "q": 2,
+      "prezzo": 5,
+      "iva": 22
+    }
+  ],
+  "condizioni": "Esempio fittizio. Valido fino al 31/12/2026. Consegna al ritiro e pagamento alla conferma."
+}
