@@ -1,10 +1,10 @@
 # FatturaFluida per Codex
 
-**AVSOF · Bisco Enrico** · 9 skill e 6 strumenti MCP locali · versione 1.0.0
+**AVSOF · Bisco Enrico** · 35 skill e 9 strumenti MCP locali · versione 1.1.0
 
 **Il cliente ha ordinato 8 pezzi. Quanti sono ancora da consegnare e quanti da fatturare?** Il pacchetto segue le righe dalla proposta all'ordine confermato, ai documenti di trasporto (DDT), alla fattura accompagnatoria e alle ricevute della fattura elettronica (FE). Puoi provarlo sui dati di esempio senza account FatturaFluida.
 
-[Scarica FatturaFluida 1.0.0](https://github.com/enrybisco/fatturafluida-skills/raw/refs/heads/main/FatturaFluida-1.0.0.zip) · [Guida tecnica](GUIDA.md) · [Apri FatturaFluida](https://fatturafluida.it/)
+[Scarica FatturaFluida 1.1.0](https://github.com/enrybisco/fatturafluida-skills/raw/refs/heads/main/FatturaFluida-1.1.0.zip) · [Guida tecnica](GUIDA.md) · [Apri FatturaFluida](https://fatturafluida.it/)
 
 ## Una vendita, riga per riga
 
@@ -43,6 +43,38 @@ codex plugin add fatturafluida@avsof-bisco-enrico
 | `$ff-badge` | Crea il biglietto da visita aziendale con il QR della pagina pubblica. |
 | `$ff-dpp` | Prepara la scheda prodotto. Chiedimi se voglio una foto o un'illustrazione. |
 | `$ff-magazzino` | Aggiungi una voce alla copia del listino e simula una consegna parziale. |
+| `$ff-ordine` | Quali modifiche devo confermare rispetto al preventivo? |
+| `$ff-ddt` | Quanti pezzi posso inserire nel prossimo DDT? |
+| `$ff-differita` | Quali DDT sono ancora da fatturare insieme? |
+| `$ff-acconti` | Ho già fatturato un acconto. Quanto resta sul saldo? |
+| `$ff-professionisti` | Prepara il riepilogo di una parcella dal mio profilo. |
+| `$ff-incassi` | Abbina gli incassi alle rate e mostra le differenze. |
+| `$ff-scadenze` | Quali importi sono scaduti e quali scadono oggi? |
+| `$ff-sdi` | Leggi questa ricevuta SdI e dimmi il prossimo controllo. |
+| `$ff-rettifica` | Devo correggere questa fattura o fare una nota di credito? |
+| `$ff-passive` | Trova le fatture ricevute da controllare. |
+| `$ff-aruba` | Prepariamo il passaggio da Aruba senza perdere lo storico. |
+| `$ff-anagrafiche` | Verifica i duplicati nella rubrica clienti e fornitori. |
+| `$ff-listino` | Controlla se questo catalogo è pronto per il listino. |
+| `$ff-archivio` | Quali fatture mancano nello storico e quali sono doppie? |
+| `$ff-conservazione` | Come verifico la conservazione delle mie fatture italiane? |
+| `$ff-esporta` | Prepara l’elenco dei documenti da esportare per il trimestre. |
+| `$ff-commercialista` | Quali permessi servono al commercialista per consultare i documenti? |
+| `$ff-resi` | Come registro questo reso senza raddoppiare la giacenza? |
+| `$ff-spazio` | Qual è lo spazio residuo dopo questo import? |
+| `$ff-ricevute` | Controlliamo una ricevuta e il suo eventuale annullo. |
+| `$ff-acquisti` | Quali dati mancano per esaminare questa fattura estera? |
+| `$ff-accesso` | Aiutami a distinguere il QR di accesso da quello della mia azienda. |
+| `$ff-quota` | Perché è scesa la quota dei documenti? |
+| `$ff-integrazioni` | Verifica perché un ordine e-commerce non ha generato la fattura. |
+| `$ff-vida` | Questo formato è davvero attivo per il paese dell’azienda? |
+| `$ff-amministrazione` | Prepara un riepilogo aggregato delle organizzazioni abilitate. |
+
+## Passaggio da Aruba e conservazione
+
+La simulazione verifica l'inventario dei documenti forniti e segnala doppioni e conflitti. Per il trasferimento operativo la skill richiede un account aziendale con piano a pagamento attivo e permessi di importazione. Verifica prima l'azienda, il periodo e la quota disponibile. Lo storico importato non viene ritrasmesso. Un PDF di cortesia non aggiunge una seconda fattura.
+
+Per l'Italia puoi verificare l'adesione alla conservazione gratuita su [Fatture e Corrispettivi](https://ivaservizi.agenziaentrate.gov.it/portale/). Consulta la [guida dell'Agenzia delle Entrate](https://agenziaentrate.gov.it/portale/web/guest/aree-tematiche/fatturazione-elettronica/guida-fatturazione-elettronica/come-predisporre-inviare-ricevere-fe/come-si-conservano-fe). Il salvataggio dei file nello storico resta distinto dalla conservazione a norma.
 
 ## Cosa resta locale
 

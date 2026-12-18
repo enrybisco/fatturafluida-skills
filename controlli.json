@@ -1,0 +1,159 @@
+{
+  "ff_ordine": {
+    "azienda": "DEMO",
+    "valuta": "EUR",
+    "preventivo": [
+      {
+        "id": "A1",
+        "sku": "001",
+        "unita": "pz",
+        "q": 10,
+        "prezzo": 3.2
+      },
+      {
+        "id": "B1",
+        "sku": "002",
+        "unita": "pz",
+        "q": 1,
+        "prezzo": 4
+      }
+    ],
+    "ordine": [
+      {
+        "id": "A2",
+        "origine": "A1",
+        "sku": "001",
+        "unita": "pz",
+        "q": 8,
+        "prezzo": 3.1
+      },
+      {
+        "id": "C2",
+        "origine": null,
+        "sku": "003",
+        "unita": "pz",
+        "q": 2,
+        "prezzo": 4
+      }
+    ]
+  },
+  "ff_scadenze": {
+    "azienda": "DEMO",
+    "valuta": "EUR",
+    "al": "2026-12-18",
+    "rate": [
+      {
+        "id": "R1",
+        "documento": "F1",
+        "data": "2026-12-10",
+        "importo": 80
+      },
+      {
+        "id": "R2",
+        "documento": "F1",
+        "data": "2026-12-18",
+        "importo": 40
+      }
+    ],
+    "incassi": [
+      {
+        "id": "I1",
+        "documento": "F1",
+        "data": "2026-12-12",
+        "rata": "R1",
+        "importo": 50
+      }
+    ]
+  },
+  "ff_importazione": {
+    "azienda": "DEMO",
+    "esistenti": [
+      {
+        "azienda": "DEMO",
+        "verso": "attiva",
+        "classe": "fattura",
+        "verificata": true,
+        "emittente": "AZ1",
+        "tipo": "TD01",
+        "data": "2026-12-01",
+        "numero": "0001",
+        "impronta": "sha-a",
+        "rif": "X0",
+        "byte": 3200
+      }
+    ],
+    "lotto": [
+      {
+        "azienda": "DEMO",
+        "verso": "attiva",
+        "classe": "fattura",
+        "verificata": true,
+        "emittente": "AZ1",
+        "tipo": "TD01",
+        "data": "2026-12-01",
+        "numero": "0001",
+        "impronta": "sha-a",
+        "rif": "A",
+        "byte": 3200
+      },
+      {
+        "azienda": "DEMO",
+        "verso": "attiva",
+        "classe": "fattura",
+        "verificata": true,
+        "emittente": "AZ1",
+        "tipo": "TD01",
+        "data": "2026-12-01",
+        "numero": "0002",
+        "impronta": "sha-b",
+        "rif": "B",
+        "byte": 3200
+      },
+      {
+        "azienda": "DEMO",
+        "verso": "attiva",
+        "classe": "fattura",
+        "verificata": true,
+        "emittente": "AZ1",
+        "tipo": "TD01",
+        "data": "2026-12-01",
+        "numero": "0002",
+        "impronta": "sha-b",
+        "rif": "C",
+        "byte": 3200
+      },
+      {
+        "azienda": "DEMO",
+        "verso": "attiva",
+        "classe": "fattura",
+        "verificata": true,
+        "emittente": "AZ1",
+        "tipo": "TD01",
+        "data": "2026-12-01",
+        "numero": "0003",
+        "impronta": "sha-c",
+        "rif": "D",
+        "byte": 3200
+      },
+      {
+        "azienda": "DEMO",
+        "verso": "attiva",
+        "classe": "fattura",
+        "verificata": true,
+        "emittente": "AZ1",
+        "tipo": "TD01",
+        "data": "2026-12-01",
+        "numero": "0003",
+        "impronta": "sha-d",
+        "rif": "E",
+        "byte": 3200
+      },
+      {
+        "azienda": "DEMO",
+        "rif": "F",
+        "classe": "allegato",
+        "byte": 500
+      }
+    ]
+  }
+}

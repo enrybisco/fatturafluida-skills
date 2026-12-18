@@ -1,6 +1,6 @@
 # FatturaFluida · Guida agli strumenti locali
 
-Il pacchetto contiene un server MCP (Model Context Protocol) avviato dal client sul computer. I sei strumenti ricevono dati JSON, non aprono connessioni di rete e non scrivono su archivi aziendali. Gli stessi calcoli si possono eseguire senza un modello. Dalla cartella estratta entra in `plugins/fatturafluida`.
+Il pacchetto contiene un server MCP (Model Context Protocol) avviato dal client sul computer. I nove strumenti ricevono dati JSON, non aprono connessioni di rete e non scrivono su archivi aziendali. Gli stessi calcoli si possono eseguire senza un modello. Dalla cartella estratta entra in `plugins/fatturafluida`.
 
 ```sh
 node verifica.mjs
@@ -18,6 +18,18 @@ Per PowerShell usa ad esempio `Get-Content -Raw -Encoding utf8 esempi/vendita.js
 - Le righe di un DDT indicano `ordineRiga`. Le righe di fattura dei beni indicano anche `ddt` e `ddtRiga`. Usa il flag `trasporto` solo se i dati sono stati verificati. Le prestazioni si confrontano separatamente.
 - Registra gli esiti con identificativi distinti, `fattura`, `canale` e stato. Per una copia di cortesia usa `email`. Non classificare come FE un allegato senza prova del canale. Il server evidenzia dati da verificare, senza interrogare sistemi nazionali.
 - Le quantità ammettono tre decimali. I residui negativi segnalano eccessi. Gli elenchi vuoti rappresentano assenze accertate. Gestisci fuori da questa simulazione annullamenti, resi, rettifiche, cambi unità e documenti cumulativi di più ordini.
+
+## Controlli prima di emettere o importare
+
+Nel file `esempi/controlli.json` trovi tre esempi. Passa a ciascuno strumento il singolo oggetto sotto la chiave corrispondente. Non inviare il file completo ad ogni funzione.
+
+**ff_ordine** confronta preventivo e ordine prima del DDT. Usa solo prezzi netti nella stessa valuta e quantità con identica unità di misura. La riga A1 passa da dieci a otto pezzi e da 3,20 a 3,10 per pezzo. Una riga scompare e una viene aggiunta. Mantieni i riferimenti per il controllo successivo con ff_traccia.
+
+**ff_scadenze** richiede data di riferimento, rate e incassi della stessa azienda e valuta già riconciliati. Ogni incasso ha un ID, una data, una rata, un documento e un importo. Le date usano AAAA-MM-GG. L'esempio ha 70,00 € da incassare, di cui 30,00 € scaduti e 40,00 € in scadenza quel giorno. Il calcolo non addebita né sollecita pagamenti.
+
+**ff_importazione** esamina un inventario normalizzato. Non caricare XML, firme o cartelle nel modello. Ricava localmente per ciascuna fattura un riferimento, azienda, verso, emittente pseudonimo stabile, tipo, data, numero come testo, byte e impronta SHA-256 dell'XML originale. Nell'esempio le impronte sono etichette dimostrative. La verifica del documento rimane a monte del calcolo. Imposta verificata solo dopo i controlli previsti. Se più file riguardano lo stesso documento riconcilia gli allegati separatamente. Una stessa identità con impronte diverse va controllata prima di qualsiasi importazione. La stima sui byte si riferisce ai file forniti, non allo spazio effettivo del server.
+
+Il conteggio restituito è una previsione. Il saldo ufficiale dipende dai record accettati nel periodo in corso. Controlla sempre il risultato nel portale. Non ripetere una richiesta dall'esito incerto e non dismettere il precedente archivio senza verifica di recuperabilità e conservazione.
 
 ## Altri strumenti
 
