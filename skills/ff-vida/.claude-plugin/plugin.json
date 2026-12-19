@@ -1,0 +1,15 @@
+{
+  "name": "ff-vida",
+  "description": "Consulta ViDA, FatturaPA, EN 16931 e percorsi nazionali di fatturazione elettronica. Distingue funzionalità attive e formati predisposti. European e-invoicing standards review.",
+  "version": "1.1.2",
+  "author": {
+    "name": "AVSOF Bisco Enrico"
+  },
+  "skills": [
+    "./"
+  ],
+  "homepage": "https://fatturafluida.it/",
+  "repository": "https://github.com/enrybisco/fatturafluida-skills",
+  "documentationUrl": "https://github.com/enrybisco/fatturafluida-skills/blob/main/README.md",
+  "privacyPolicyUrl": "https://fatturafluida.it/privacy"
+}
