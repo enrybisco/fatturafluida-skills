@@ -1,0 +1,15 @@
+{
+  "name": "ff-fattura",
+  "description": "Verifica i dati per emettere una fattura elettronica o accompagnatoria e il canale disponibile in Italia, Francia, Germania e Spagna. Electronic invoicing and shipment invoice checks.",
+  "version": "1.1.2",
+  "author": {
+    "name": "AVSOF Bisco Enrico"
+  },
+  "skills": [
+    "./"
+  ],
+  "homepage": "https://fatturafluida.it/",
+  "repository": "https://github.com/enrybisco/fatturafluida-skills",
+  "documentationUrl": "https://github.com/enrybisco/fatturafluida-skills/blob/main/README.md",
+  "privacyPolicyUrl": "https://fatturafluida.it/privacy"
+}
