@@ -1,0 +1,15 @@
+{
+  "name": "ff-accesso",
+  "description": "Guida al recupero dell’accesso a FatturaFluida, impostazioni, passkey e notifiche aziendali. FatturaFluida account settings and sign-in help.",
+  "version": "1.1.2",
+  "author": {
+    "name": "AVSOF Bisco Enrico"
+  },
+  "skills": [
+    "./"
+  ],
+  "homepage": "https://fatturafluida.it/",
+  "repository": "https://github.com/enrybisco/fatturafluida-skills",
+  "documentationUrl": "https://github.com/enrybisco/fatturafluida-skills/blob/main/README.md",
+  "privacyPolicyUrl": "https://fatturafluida.it/privacy"
+}
