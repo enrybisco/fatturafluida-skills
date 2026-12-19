@@ -1,0 +1,15 @@
+{
+  "name": "ff-acquisti",
+  "description": "Guida all’esame di fatture di acquisto che possono richiedere integrazione o autofattura, anche estere. Cross-border purchase invoices and self-billing checks.",
+  "version": "1.1.2",
+  "author": {
+    "name": "AVSOF Bisco Enrico"
+  },
+  "skills": [
+    "./"
+  ],
+  "homepage": "https://fatturafluida.it/",
+  "repository": "https://github.com/enrybisco/fatturafluida-skills",
+  "documentationUrl": "https://github.com/enrybisco/fatturafluida-skills/blob/main/README.md",
+  "privacyPolicyUrl": "https://fatturafluida.it/privacy"
+}
