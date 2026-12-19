@@ -1,0 +1,15 @@
+{
+  "name": "ff-quota",
+  "description": "Riconcilia unità documentali utilizzate e residue, abbonamento, acquisti già effettuati e scadenza del servizio. FatturaFluida subscription and document allowance.",
+  "version": "1.1.2",
+  "author": {
+    "name": "AVSOF Bisco Enrico"
+  },
+  "skills": [
+    "./"
+  ],
+  "homepage": "https://fatturafluida.it/",
+  "repository": "https://github.com/enrybisco/fatturafluida-skills",
+  "documentationUrl": "https://github.com/enrybisco/fatturafluida-skills/blob/main/README.md",
+  "privacyPolicyUrl": "https://fatturafluida.it/privacy"
+}
