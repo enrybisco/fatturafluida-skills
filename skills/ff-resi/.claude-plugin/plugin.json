@@ -1,0 +1,15 @@
+{
+  "name": "ff-resi",
+  "description": "Verifica merce rientrata, rilasci di prenotazioni e annullamenti di consegne senza duplicare giacenze o rimborsi. Stock returns and reservation reconciliation.",
+  "version": "1.1.2",
+  "author": {
+    "name": "AVSOF Bisco Enrico"
+  },
+  "skills": [
+    "./"
+  ],
+  "homepage": "https://fatturafluida.it/",
+  "repository": "https://github.com/enrybisco/fatturafluida-skills",
+  "documentationUrl": "https://github.com/enrybisco/fatturafluida-skills/blob/main/README.md",
+  "privacyPolicyUrl": "https://fatturafluida.it/privacy"
+}
