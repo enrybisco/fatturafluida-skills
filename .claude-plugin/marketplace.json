@@ -8,456 +8,316 @@
       "name": "ff-accesso",
       "description": "Guida al recupero dell’accesso a FatturaFluida, impostazioni, passkey e notifiche aziendali. FatturaFluida account settings and sign-in help.",
       "source": "./skills/ff-accesso",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-acconti",
       "description": "Collega acconti a preventivo e fatture, verifica importi già fatturati e residuo senza doppie detrazioni. Invoice deposits and outstanding balance.",
       "source": "./skills/ff-acconti",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-acquisti",
       "description": "Guida all’esame di fatture di acquisto che possono richiedere integrazione o autofattura, anche estere. Cross-border purchase invoices and self-billing checks.",
       "source": "./skills/ff-acquisti",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-amministrazione",
       "description": "Prepara un riepilogo amministrativo autorizzato di FatturaFluida con statistiche aggregate sul servizio. FatturaFluida account administration report.",
       "source": "./skills/ff-amministrazione",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-anagrafiche",
       "description": "Importa e riconcilia clienti e fornitori, controlla codici fiscali, recapiti, colonne e duplicati. Usa per rubrica e ricerca cliente. Customer and supplier contact import.",
       "source": "./skills/ff-anagrafiche",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-archivio",
       "description": "Inventaria XML, PDF, ZIP e P7M di fatture storiche. Controlla duplicati, originali e corrispondenze con l’archivio aziendale. Invoice archive and duplicate XML detection.",
       "source": "./skills/ff-archivio",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-aruba",
       "description": "Guida la migrazione da Aruba a FatturaFluida con piano attivo. Controlla azienda, export, capacità, documenti conteggiati e riconciliazione. Aruba invoice migration checklist.",
       "source": "./skills/ff-aruba",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-badge",
       "description": "Crea un biglietto da visita o badge aziendale stampabile con codice QR diretto a una pagina pubblica approvata. QR business card.",
       "source": "./skills/ff-badge",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-commercialista",
       "description": "Prepara una delega temporanea al commercialista e verifica accesso per consultazione, importazione o esportazione. Assiste con la revoca. Temporary accountant access.",
       "source": "./skills/ff-commercialista",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-conservazione",
       "description": "Assiste nella conservazione digitale delle fatture attive e passive, nell’adesione gratuita dell’Agenzia delle Entrate e nella verifica delle ricevute. Electronic invoice preservation in Italy.",
       "source": "./skills/ff-conservazione",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-ddt",
       "description": "Guida all’evasione di un ordine di beni fisici e alla preparazione del documento di trasporto, anche parziale. Delivery note for a partial shipment.",
       "source": "./skills/ff-ddt",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-differita",
       "description": "Controlla DDT e righe ancora fatturabili per la fatturazione differita, evitando doppioni con fatture accompagnatorie. Deferred invoicing from delivery notes.",
       "source": "./skills/ff-differita",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-dpp",
       "description": "Prepara un passaporto digitale di prodotto (DPP), una scheda pubblica e il QR, con foto fornita o illustrazione richiesta. Digital Product Passport and QR.",
       "source": "./skills/ff-dpp",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-email",
       "description": "Prepara la mail con copia della fattura, verifica allegato e recapito e controlla se è già partita. Invoice cover email.",
       "source": "./skills/ff-email",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-esporta",
       "description": "Riunisci PDF, XML, ricevute ed estrazioni per periodo con un indice di integrità e un conteggio dei file. Invoice and receipt export checklist.",
       "source": "./skills/ff-esporta",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-fattura",
       "description": "Verifica i dati per emettere una fattura elettronica o accompagnatoria e il canale disponibile in Italia, Francia, Germania e Spagna. Electronic invoicing and shipment invoice checks.",
       "source": "./skills/ff-fattura",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-incassi",
       "description": "Riconcilia pagamenti e fatture, pagamenti parziali, saldi ed eccedenze senza effettuare movimenti bancari. Invoice payment matching.",
       "source": "./skills/ff-incassi",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-integrazioni",
       "description": "Verifica configurazione delle API di fatturazione, e-commerce, notifiche e duplicati di ordini o pagamenti. Billing API and ecommerce integration review.",
       "source": "./skills/ff-integrazioni",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-listino",
       "description": "Abbina colonne CSV, XLS e XLSX a prodotti e servizi di FatturaFluida. Verifica codici, tipo prezzo, unità e descrizioni multilingue. CSV and Excel price list import.",
       "source": "./skills/ff-listino",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-magazzino",
       "description": "Gestione magazzino. Prepara inserimenti, modifiche o cancellazioni di prodotti e simula prenotazioni, carichi, consegne e resi. Inventory management and stock movements.",
       "source": "./skills/ff-magazzino",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-ordine",
       "description": "Prepara una conferma d’ordine da un preventivo, anche con aggiunte, rimozioni, righe divise e prezzi diversi. Prima del DDT. Sales order confirmation and quote changes.",
       "source": "./skills/ff-ordine",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-passive",
       "description": "Controlla fatture passive, originali XML, fornitore, recapito e corrispondenza con acquisti e consegne. Supplier invoice matching.",
       "source": "./skills/ff-passive",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-preventivo",
       "description": "Prepara un preventivo commerciale stampabile con righe, prezzi, validità, scadenze e condizioni. Sales quote and cost estimate.",
       "source": "./skills/ff-preventivo",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-professionisti",
       "description": "Rivedi una parcella professionale, contributi, bollo, rivalsa e ritenute, distinguendo imponibile e netto da pagare. Professional fee invoice review.",
       "source": "./skills/ff-professionisti",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-profilo",
       "description": "Guida i dieci passaggi del profilo aziendale di FatturaFluida, verifica campi e segnala dati mancanti prima di compilare documenti. FatturaFluida company onboarding.",
       "source": "./skills/ff-profilo",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-proforma",
       "description": "Prepara una fattura pro forma da un preventivo, da un ordine o da righe confermate, senza numerazione o invio fiscale. Pro forma invoice draft.",
       "source": "./skills/ff-proforma",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-quota",
       "description": "Riconcilia unità documentali utilizzate e residue, abbonamento, acquisti già effettuati e scadenza del servizio. FatturaFluida subscription and document allowance.",
       "source": "./skills/ff-quota",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-resi",
       "description": "Verifica merce rientrata, rilasci di prenotazioni e annullamenti di consegne senza duplicare giacenze o rimborsi. Stock returns and reservation reconciliation.",
       "source": "./skills/ff-resi",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-rettifica",
       "description": "Distingui correzione di bozza, scarto, storno, nota di credito o debito e riemissione di una fattura. Invoice correction and credit note.",
       "source": "./skills/ff-rettifica",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-ricevute",
       "description": "Assiste con vendite al dettaglio, ricevute, annulli e resi e verifica i documenti giornalieri. Retail receipt checks.",
       "source": "./skills/ff-ricevute",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-scadenze",
       "description": "Prepara uno scadenzario a una data precisa e distingue rate future, in scadenza oggi e scadute. Prepara solleciti da verificare. Accounts receivable aging and payment reminders.",
       "source": "./skills/ff-scadenze",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-sdi",
       "description": "Ricostruisce il percorso di una fattura elettronica italiana tra invio, scarto, mancata consegna ed esiti della PA. Italian e-invoice delivery status.",
       "source": "./skills/ff-sdi",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-spazio",
       "description": "Valuta capacità di archivio, GB disponibili, foto, importazioni e consumo della quota documenti senza caricare file. Invoice storage capacity planning.",
       "source": "./skills/ff-spazio",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-traccia",
       "description": "Segui un prodotto dal preventivo all’ordine confermato con righe variate, DDT, fattura accompagnatoria ed esiti FE. Riconcilia consegne parziali e quantità mancanti. Quote to order and invoice reconciliation.",
       "source": "./skills/ff-traccia",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     },
     {
       "name": "ff-vida",
       "description": "Consulta ViDA, FatturaPA, EN 16931 e percorsi nazionali di fatturazione elettronica. Distingue funzionalità attive e formati predisposti. European e-invoicing standards review.",
       "source": "./skills/ff-vida",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "AVSOF Bisco Enrico"
-      },
-      "strict": false,
-      "skills": [
-        "./"
-      ]
+      }
     }
   ],
   "metadata": {
