@@ -1,0 +1,15 @@
+{
+  "name": "ff-aruba",
+  "description": "Guida la migrazione da Aruba a FatturaFluida con piano attivo. Controlla azienda, export, capacità, documenti conteggiati e riconciliazione. Aruba invoice migration checklist.",
+  "version": "1.1.2",
+  "author": {
+    "name": "AVSOF Bisco Enrico"
+  },
+  "skills": [
+    "./"
+  ],
+  "homepage": "https://fatturafluida.it/",
+  "repository": "https://github.com/enrybisco/fatturafluida-skills",
+  "documentationUrl": "https://github.com/enrybisco/fatturafluida-skills/blob/main/README.md",
+  "privacyPolicyUrl": "https://fatturafluida.it/privacy"
+}
