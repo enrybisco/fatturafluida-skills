@@ -1,0 +1,15 @@
+{
+  "name": "ff-badge",
+  "description": "Crea un biglietto da visita o badge aziendale stampabile con codice QR diretto a una pagina pubblica approvata. QR business card.",
+  "version": "1.1.2",
+  "author": {
+    "name": "AVSOF Bisco Enrico"
+  },
+  "skills": [
+    "./"
+  ],
+  "homepage": "https://fatturafluida.it/",
+  "repository": "https://github.com/enrybisco/fatturafluida-skills",
+  "documentationUrl": "https://github.com/enrybisco/fatturafluida-skills/blob/main/README.md",
+  "privacyPolicyUrl": "https://fatturafluida.it/privacy"
+}
