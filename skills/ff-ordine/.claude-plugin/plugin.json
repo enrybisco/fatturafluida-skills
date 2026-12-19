@@ -1,0 +1,15 @@
+{
+  "name": "ff-ordine",
+  "description": "Prepara una conferma d’ordine da un preventivo, anche con aggiunte, rimozioni, righe divise e prezzi diversi. Prima del DDT. Sales order confirmation and quote changes.",
+  "version": "1.1.2",
+  "author": {
+    "name": "AVSOF Bisco Enrico"
+  },
+  "skills": [
+    "./"
+  ],
+  "homepage": "https://fatturafluida.it/",
+  "repository": "https://github.com/enrybisco/fatturafluida-skills",
+  "documentationUrl": "https://github.com/enrybisco/fatturafluida-skills/blob/main/README.md",
+  "privacyPolicyUrl": "https://fatturafluida.it/privacy"
+}
