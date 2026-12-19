@@ -6,6 +6,63 @@
 
 [Scarica FatturaFluida 1.1.0](https://github.com/enrybisco/fatturafluida-skills/raw/refs/heads/main/FatturaFluida-1.1.0.zip) · [Guida tecnica](GUIDA.md) · [Apri FatturaFluida](https://fatturafluida.it/)
 
+## Installa una sola skill
+
+Per preparare un **preventivo**, controllare una **fattura elettronica** o riconciliare il **magazzino**, scegli la singola procedura dalla tabella. Apri il suo file per leggere quali dati chiede e quali verifiche esegue. Puoi usare dati di esempio.
+
+Con la CLI Skills e Node.js, dalla cartella del progetto, ad esempio per Codex:
+
+```sh
+npx skills add enrybisco/fatturafluida-skills --skill ff-preventivo -a codex
+```
+
+Per Claude Code sostituisci `codex` con `claude-code`. Puoi anche usare il catalogo di questo repository direttamente in Claude Code:
+
+```text
+/plugin marketplace add enrybisco/fatturafluida-skills
+/plugin install ff-preventivo@fatturafluida
+```
+
+Sostituisci `ff-preventivo` con il nome che ti serve. Scegli un solo metodo. La singola skill contiene le istruzioni. Il [pacchetto completo](#installazione) aggiunge i nove strumenti di calcolo e gli esempi. Le procedure guidate non inviano documenti fiscali.
+
+| Operazione | Nome per l’installazione | English |
+|---|---|---|
+| [Account e impostazioni](skills/ff-accesso/SKILL.md) | `ff-accesso` | FatturaFluida account settings and sign-in help |
+| [Acconti e saldo](skills/ff-acconti/SKILL.md) | `ff-acconti` | Invoice deposits and outstanding balance |
+| [Integrazioni e autofatture](skills/ff-acquisti/SKILL.md) | `ff-acquisti` | Cross-border purchase invoices and self-billing checks |
+| [Riepiloga la gestione](skills/ff-amministrazione/SKILL.md) | `ff-amministrazione` | FatturaFluida account administration report |
+| [Clienti e fornitori](skills/ff-anagrafiche/SKILL.md) | `ff-anagrafiche` | Customer and supplier contact import |
+| [Verifica lo storico fiscale](skills/ff-archivio/SKILL.md) | `ff-archivio` | Invoice archive and duplicate XML detection |
+| [Passa da Aruba](skills/ff-aruba/SKILL.md) | `ff-aruba` | Aruba invoice migration checklist |
+| [Crea il QR aziendale](skills/ff-badge/SKILL.md) | `ff-badge` | QR business card |
+| [Gestisci la delega](skills/ff-commercialista/SKILL.md) | `ff-commercialista` | Temporary accountant access |
+| [Conserva le fatture](skills/ff-conservazione/SKILL.md) | `ff-conservazione` | Electronic invoice preservation in Italy |
+| [Prepara il DDT](skills/ff-ddt/SKILL.md) | `ff-ddt` | Delivery note for a partial shipment |
+| [Raggruppa le consegne](skills/ff-differita/SKILL.md) | `ff-differita` | Deferred invoicing from delivery notes |
+| [Prepara una scheda prodotto](skills/ff-dpp/SKILL.md) | `ff-dpp` | Digital Product Passport and QR |
+| [Prepara l’email della fattura](skills/ff-email/SKILL.md) | `ff-email` | Invoice cover email |
+| [Esporta i documenti](skills/ff-esporta/SKILL.md) | `ff-esporta` | Invoice and receipt export checklist |
+| [Verifica fattura e canale FE](skills/ff-fattura/SKILL.md) | `ff-fattura` | Electronic invoicing and shipment invoice checks |
+| [Abbina incassi e rate](skills/ff-incassi/SKILL.md) | `ff-incassi` | Invoice payment matching |
+| [Controlla le integrazioni](skills/ff-integrazioni/SKILL.md) | `ff-integrazioni` | Billing API and ecommerce integration review |
+| [Importa il listino](skills/ff-listino/SKILL.md) | `ff-listino` | CSV and Excel price list import |
+| [Gestisci articoli e giacenze](skills/ff-magazzino/SKILL.md) | `ff-magazzino` | Inventory management and stock movements |
+| [Conferma e confronta l’ordine](skills/ff-ordine/SKILL.md) | `ff-ordine` | Sales order confirmation and quote changes |
+| [Verifica le fatture ricevute](skills/ff-passive/SKILL.md) | `ff-passive` | Supplier invoice matching |
+| [Prepara un preventivo](skills/ff-preventivo/SKILL.md) | `ff-preventivo` | Sales quote and cost estimate |
+| [Prepara una parcella](skills/ff-professionisti/SKILL.md) | `ff-professionisti` | Professional fee invoice review |
+| [Configura l’azienda](skills/ff-profilo/SKILL.md) | `ff-profilo` | FatturaFluida company onboarding |
+| [Prepara una pro forma](skills/ff-proforma/SKILL.md) | `ff-proforma` | Pro forma invoice draft |
+| [Controlla la quota documenti](skills/ff-quota/SKILL.md) | `ff-quota` | FatturaFluida subscription and document allowance |
+| [Riconcilia un reso](skills/ff-resi/SKILL.md) | `ff-resi` | Stock returns and reservation reconciliation |
+| [Correggi una fattura](skills/ff-rettifica/SKILL.md) | `ff-rettifica` | Invoice correction and credit note |
+| [Ricevute e corrispettivi](skills/ff-ricevute/SKILL.md) | `ff-ricevute` | Retail receipt checks |
+| [Controlla le scadenze](skills/ff-scadenze/SKILL.md) | `ff-scadenze` | Accounts receivable aging and payment reminders |
+| [Leggi gli esiti SdI](skills/ff-sdi/SKILL.md) | `ff-sdi` | Italian e-invoice delivery status |
+| [Stima spazio e quota](skills/ff-spazio/SKILL.md) | `ff-spazio` | Invoice storage capacity planning |
+| [Exec Trace della vendita](skills/ff-traccia/SKILL.md) | `ff-traccia` | Quote to order and invoice reconciliation |
+| [Controlla standard e paesi](skills/ff-vida/SKILL.md) | `ff-vida` | European e-invoicing standards review |
+
 ## Una vendita, riga per riga
 
 Il preventivo P1 contiene 10 pezzi A e 2 pezzi B. L'ordine confermato O1 riduce A a 8, elimina B e aggiunge 3 pezzi C. Il primo DDT consegna 5 A e 3 C, il secondo altri 2 A. La fattura F1 copre il primo DDT. La ricevuta R1 riguarda la stessa fattura.
