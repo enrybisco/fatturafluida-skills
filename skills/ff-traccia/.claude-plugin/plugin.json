@@ -1,0 +1,15 @@
+{
+  "name": "ff-traccia",
+  "description": "Segui un prodotto dal preventivo all’ordine confermato con righe variate, DDT, fattura accompagnatoria ed esiti FE. Riconcilia consegne parziali e quantità mancanti. Quote to order and invoice reconciliation.",
+  "version": "1.1.2",
+  "author": {
+    "name": "AVSOF Bisco Enrico"
+  },
+  "skills": [
+    "./"
+  ],
+  "homepage": "https://fatturafluida.it/",
+  "repository": "https://github.com/enrybisco/fatturafluida-skills",
+  "documentationUrl": "https://github.com/enrybisco/fatturafluida-skills/blob/main/README.md",
+  "privacyPolicyUrl": "https://fatturafluida.it/privacy"
+}
