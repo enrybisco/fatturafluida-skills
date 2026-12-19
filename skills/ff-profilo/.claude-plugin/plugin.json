@@ -1,0 +1,15 @@
+{
+  "name": "ff-profilo",
+  "description": "Guida i dieci passaggi del profilo aziendale di FatturaFluida, verifica campi e segnala dati mancanti prima di compilare documenti. FatturaFluida company onboarding.",
+  "version": "1.1.2",
+  "author": {
+    "name": "AVSOF Bisco Enrico"
+  },
+  "skills": [
+    "./"
+  ],
+  "homepage": "https://fatturafluida.it/",
+  "repository": "https://github.com/enrybisco/fatturafluida-skills",
+  "documentationUrl": "https://github.com/enrybisco/fatturafluida-skills/blob/main/README.md",
+  "privacyPolicyUrl": "https://fatturafluida.it/privacy"
+}
