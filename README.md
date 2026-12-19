@@ -8,6 +8,8 @@
 
 ## Installa una sola skill
 
+[Sfoglia le 35 skill su Skills.sh](https://www.skills.sh/enrybisco/fatturafluida-skills) oppure cerca su AgentSkill.sh [preventivo](https://agentskill.sh/q/preventivo), [fattura elettronica](https://agentskill.sh/q/fattura%20elettronica) o [magazzino](https://agentskill.sh/q/magazzino).
+
 Per preparare un **preventivo**, controllare una **fattura elettronica** o riconciliare il **magazzino**, scegli la singola procedura dalla tabella. Apri il suo file per leggere quali dati chiede e quali verifiche esegue. Puoi usare dati di esempio.
 
 Con la CLI Skills e Node.js, dalla cartella del progetto, ad esempio per Codex:
