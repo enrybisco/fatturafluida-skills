@@ -1,0 +1,15 @@
+{
+  "name": "ff-professionisti",
+  "description": "Rivedi una parcella professionale, contributi, bollo, rivalsa e ritenute, distinguendo imponibile e netto da pagare. Professional fee invoice review.",
+  "version": "1.1.2",
+  "author": {
+    "name": "AVSOF Bisco Enrico"
+  },
+  "skills": [
+    "./"
+  ],
+  "homepage": "https://fatturafluida.it/",
+  "repository": "https://github.com/enrybisco/fatturafluida-skills",
+  "documentationUrl": "https://github.com/enrybisco/fatturafluida-skills/blob/main/README.md",
+  "privacyPolicyUrl": "https://fatturafluida.it/privacy"
+}
