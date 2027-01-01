@@ -36,7 +36,7 @@ Per prezzi netti, valuta a due decimali, quantità positive fino a tre decimali,
 
 Con prezzi lordi, sconti da calcolare, anticipi, bollo, ritenute, rivalse o altri oneri, lascia in evidenza i campi da verificare. Non applicare il calcolo semplificato. Usa il totale restituito dal profilo fiscale abilitato oppure lascia il totale aperto. Per più valute separa i documenti.
 
-[Preventivi aziendali](https://fatturafluida.it/commercial-documents/quotes). Se è presente il connettore remoto autorizzato, verifica le operazioni disponibili. Per salvare una bozza QUOTE usa l'ID del destinatario corretto, una chiave stabile per il tentativo e verifica la revisione salvata.
+[Preventivi aziendali](https://fatturafluida.it/commercial-documents/quotes). La skill singola si ferma alla bozza locale. Se l’utente chiede di salvarla nel gestionale, indicagli come controllare azienda, destinatario, righe e revisione. Il collegamento remoto richiede un’autorizzazione separata. Non trasferire dati dalla conversazione.
 
 ### Perimetro
 
