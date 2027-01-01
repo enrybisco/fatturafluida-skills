@@ -6,6 +6,14 @@
 
 [Scarica FatturaFluida 1.1.0](https://github.com/enrybisco/fatturafluida-skills/raw/refs/heads/main/FatturaFluida-1.1.0.zip) · [Guida tecnica](GUIDA.md) · [Apri FatturaFluida](https://fatturafluida.it/)
 
+## Cosa puoi fare gratis
+
+Puoi usare le skill anche nel tuo lavoro e consegnare ai clienti i documenti preparati. Per esempio, puoi creare un preventivo, confrontarlo con l’ordine confermato e calcolare le quantità ancora da fatturare. La [licenza AVSOF](LICENSE) riserva la rivendita del software al titolare. I componenti di terzi mantengono le proprie licenze.
+
+## Quando serve il servizio online
+
+La preparazione locale è gratuita. Per trasmettere una fattura elettronica al Sistema di Interscambio (SdI) con [FatturaFluida](https://fatturafluida.it/) servono un’azienda abilitata, i permessi di invio e un servizio a pagamento. Controlla il piano e i documenti disponibili prima di confermare. Installare una skill non abilita l’accesso agli archivi aziendali. Gli strumenti locali non inviano fatture.
+
 ## Installa una sola skill
 
 [Sfoglia le 35 skill su Skills.sh](https://www.skills.sh/enrybisco/fatturafluida-skills) oppure cerca su AgentSkill.sh [preventivo](https://agentskill.sh/q/preventivo), [fattura elettronica](https://agentskill.sh/q/fattura%20elettronica) o [magazzino](https://agentskill.sh/q/magazzino).

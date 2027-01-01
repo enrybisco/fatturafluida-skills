@@ -1,5 +1,7 @@
 # FatturaFluida · Guida agli strumenti locali
 
+Puoi preparare gratuitamente preventivi, pro forma e controlli locali anche per la tua attività professionale. L’invio allo SdI tramite FatturaFluida è un servizio a pagamento separato. Prima di procedere controlla la disponibilità del servizio per l’azienda selezionata e lascia la conferma finale a chi ha il permesso di inviare. Il comando remoto `invoice_draft_create` è disponibile soltanto in ambiente di prova. Per una bozza reale usa il gestionale.
+
 Il pacchetto contiene un server MCP (Model Context Protocol) avviato dal client sul computer. I nove strumenti ricevono dati JSON, non aprono connessioni di rete e non scrivono su archivi aziendali. Gli stessi calcoli si possono eseguire senza un modello. Dalla cartella estratta entra in `plugins/fatturafluida`.
 
 ```sh
