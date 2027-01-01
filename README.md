@@ -150,3 +150,51 @@ Le skill e i calcoli forniti sono gratuiti. Restano valide le condizioni del cli
 Per salvare nel gestionale, pubblicare un passaporto, inviare email, emettere una fattura o controllare le ricevute ufficiali occorrono il portale, il profilo e i permessi appropriati. Questo pacchetto non abilita la trasmissione fiscale. I percorsi per Italia, Francia, Germania e Spagna sono verifiche guidate. Gli strumenti non certificano la conformità di un DPP e non determinano il regime fiscale.
 
 [Configurazione](https://fatturafluida.it/onboarding) · [Informazioni sul servizio](https://fatturafluida.it/#prezzi) · [Privacy](https://fatturafluida.it/privacy) · [Exec Trace per sviluppatori](https://github.com/enrybisco/avsof-bisco-enrico-exec-tracing)
+
+## Privacy delle skill
+
+Le skill singole sono istruzioni per l’assistente. Possono esaminare i dati che fornisci, tra cui nomi e recapiti riportati nei documenti. Usa alias e solo i campi indispensabili. Le skill non dispongono di un server, di credenziali o di un sistema di tracciamento. AVSOF non riceve né conserva i contenuti della conversazione tramite queste skill. L’assistente che usi e gli eventuali strumenti separati seguono le rispettive impostazioni e informative.
+
+Le operazioni online sono distinte e richiedono un’azione dell’utente. Se scegli di registrare o inviare documenti dal gestionale, si applica l’[informativa di FatturaFluida](https://fatturafluida.it/privacy). Per supporto o segnalazioni di sicurezza scrivi a info@avsof.com indicando la funzione e un esempio fittizio. Non inviare password, fatture reali o codici di accesso.
+
+## Prova le skill con dati fittizi
+
+Scegli una richiesta dalla riga della skill. Per queste prove non servono un account nel gestionale né un collegamento aziendale. Se mancano dati, la skill deve indicare quali servono. Per una verifica tecnica degli strumenti aggiuntivi consulta la [guida](GUIDA.md).
+
+| Skill | Esempio 1 | Esempio 2 | Esempio 3 |
+|---|---|---|---|
+| ff-accesso | Come accedo con una passkey? | Ho cambiato telefono. Come recupero l’accesso? | Dove controllo le notifiche? |
+| ff-acconti | Stima il saldo su 500 € con 100 € di acconto. | Verifica due acconti da 60 € su 120 €. | Segnala gli acconti duplicati A1 e A1. |
+| ff-acquisti | Quali dati mancano per un acquisto UE di beni? | Controlla un acquisto di servizi extra UE. | Distingui una fattura passiva da un’autofattura. |
+| ff-amministrazione | Riepiloga 3 fatture e 2 pagamenti. | Evidenzia 200 € di incassi non abbinati. | Separa bozze e documenti emessi. |
+| ff-anagrafiche | Quali dati servono per un cliente PA? | Confronta due schede con lo stesso identificativo. | Prepara una scheda fornitore con alias F1. |
+| ff-archivio | Controlla i numeri 1, 2 e 4 della serie A. | Cerca duplicati tra A1, A1 e B1. | Quali registri servono per il riscontro? |
+| ff-aruba | Prepara la lista prima del passaggio da Aruba. | Confronta 100 XML esportati e 98 importati. | Come tratto documenti già conservati? |
+| ff-badge | Prepara i campi del QR per Azienda Demo. | Quali recapiti personali posso escludere? | Controlla una scheda senza telefono. |
+| ff-commercialista | Quali permessi servono per la sola lettura? | Riepiloga una delega in scadenza domani. | Come controllo se la delega è revocata? |
+| ff-conservazione | Distingui archivio e conservazione. | Come verifico l’adesione al servizio dell’Agenzia? | Quali periodi risultano scoperti tra due contratti? |
+| ff-ddt | Prepara un DDT per 3 pezzi di X. | Quali dati del vettore mancano? | Controlla una consegna parziale di 4 pezzi su 7. |
+| ff-differita | Raggruppa due DDT per cliente C1. | Separa consegne di clienti diversi. | Individua il DDT già fatturato. |
+| ff-dpp | Prepara una scheda per il lotto L1. | Separa informazioni pubbliche e interne. | Quali prove servono per dichiarare il materiale? |
+| ff-email | Scrivi una bozza per la fattura A1. | Prepara un promemoria cortese di scadenza. | Controlla destinatario e allegati senza inviare. |
+| ff-esporta | Pianifica l’export delle fatture di marzo. | Verifica se mancano due file su venti. | Elenca i campi da escludere prima della condivisione. |
+| ff-fattura | Cosa manca per una fattura a una PA italiana? | Che controlli richiede una fattura B2B in Germania? | Verifica una fattura accompagnatoria senza trasmetterla. |
+| ff-incassi | Abbina 80 € a una rata di 100 €. | Distribuisci 150 € su due rate da 75 €. | Segnala due pagamenti con la stessa referenza. |
+| ff-integrazioni | Quali permessi servono per leggere il catalogo? | Come verifico un ordine arrivato due volte? | Distingui test e produzione senza mostrare chiavi. |
+| ff-listino | Controlla il codice duplicato X nel listino. | Confronta prezzo 12 € e prezzo 14 €. | Segnala le righe senza valuta. |
+| ff-magazzino | Calcola la giacenza con 8 carichi e 3 scarichi. | Quali controlli precedono la rimozione di un articolo? | Confronta 5 pezzi fisici e 6 registrati. |
+| ff-ordine | Confronta l’offerta per 10 pezzi con un ordine di 8. | Quali righe sono state aggiunte? | Prepara il riepilogo prima della conferma. |
+| ff-passive | Confronta la fattura ricevuta con l’ordine O1. | Segnala due XML con la stessa chiave. | Controlla quantità ricevute e fatturate. |
+| ff-preventivo | Stima 3 pezzi a 20 € prima delle imposte. | Modifica l’offerta da 3 a 5 pezzi. | Quali dati mancano per una validità di 30 giorni? |
+| ff-professionisti | Prepara una parcella per 4 ore a 50 €. | Quali dati mancano per calcolare la cassa? | Separa compenso e rimborsi. |
+| ff-profilo | Guidami nella configurazione di una nuova azienda. | Cosa devo verificare se cambio regime? | Elenca i dati che posso riusare. |
+| ff-proforma | Prepara una pro forma da 150 € prima delle imposte. | Aggiungi una scadenza tra dieci giorni. | Cosa manca per passare alla fattura? |
+| ff-quota | Calcola il residuo di 100 unità con 42 consumate. | Distingui un nuovo XML da un secondo tentativo. | Confronta due saldi prima e dopo l’import. |
+| ff-resi | Registra in bozza un reso di 2 pezzi su 5. | Controlla un reso superiore al consegnato. | Abbina R1 alla consegna D1. |
+| ff-rettifica | Quali dati servono per rettificare A1? | Confronta importo originario e importo corretto. | Distingui uno scarto da una fattura già accettata. |
+| ff-ricevute | Riepiloga le ricevute di un giorno. | Separa storni e incassi. | Confronta il totale delle ricevute con la chiusura. |
+| ff-scadenze | Ordina tre rate per data. | Separa scaduti e pagati. | Quali scadenze non hanno un importo? |
+| ff-sdi | Come interpreto una mancata consegna? | Qual è il prossimo controllo dopo uno scarto? | Evita un secondo invio se manca l’esito. |
+| ff-spazio | Quanto resta su 1000 byte con 700 usati? | Un file da 400 byte entra nei 300 rimasti? | Distingui spazio e quota di documenti. |
+| ff-traccia | Segui 8 pezzi ordinati e 5 consegnati. | Rintraccia la prima quantità incoerente. | Confronta fatture e consegne per la riga R1. |
+| ff-vida | Quali verifiche servono per il paese del destinatario? | Distingui canale e formato strutturato. | Quali dati servono per verificare la decorrenza di un obbligo? |
