@@ -1,10 +1,10 @@
 # FatturaFluida per Codex
 
-**AVSOF · Bisco Enrico** · 35 skill e 9 strumenti MCP locali · versione 1.1.0
+**AVSOF · Bisco Enrico** · 35 skill e 9 strumenti MCP locali · versione 1.1.3
 
 **Il cliente ha ordinato 8 pezzi. Quanti sono ancora da consegnare e quanti da fatturare?** Il pacchetto segue le righe dalla proposta all'ordine confermato, ai documenti di trasporto (DDT), alla fattura accompagnatoria e alle ricevute della fattura elettronica (FE). Puoi provarlo sui dati di esempio senza account FatturaFluida.
 
-[Scarica FatturaFluida 1.1.0](https://github.com/enrybisco/fatturafluida-skills/raw/refs/heads/main/FatturaFluida-1.1.0.zip) · [Guida tecnica](GUIDA.md) · [Apri FatturaFluida](https://fatturafluida.it/)
+[Scarica FatturaFluida 1.1.3](https://github.com/enrybisco/fatturafluida-skills/releases/download/v1.1.3/FatturaFluida-1.1.3.zip) · [Guida tecnica](GUIDA.md) · [Apri FatturaFluida](https://fatturafluida.it/)
 
 ## Cosa puoi fare gratis
 
